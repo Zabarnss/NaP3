@@ -1,2 +1,6 @@
-# NaP3
-NaP3 panadapter and CAT control application
+# NaP3 v5.6.0.2
+## NaP3 is panadapter and radio control software that was originally developed by Pete Connors G4PLZ (formerly F5VNB) and is based on PowerSDR software originally developed by Flex Radio, and in particular, the PowerSDR/IF version by WU2X. It has been widely used on combination with the LP-PAN SDR Panadapter hardware of TelePost Inc (LP-PAN). A detailed (but not up-to-date description of its installation and operation is available here (NaP3). It has been widely used with Elecraft K3 transceivers but is capable of working with any receiver or transceiver that is CAT-control capable and that has IF output as either I/Q audio or I/Q at IF frequencies (with hardware such as LP-PAN).
+## G4PLZ was kind enough to give me the source code, as he stopped development of it many years ago. I was able to compile the code in Microsoft Visual Studio and provide the source code here under Pete’s original GPL license. My only modification was to fix the “red x of death” bug, which can also appear as a white application window upon startup. I found this was due to the application starting in minimized window mode and simply changed a single line so that this could not longer occur. This modified version of the original code (v5.6.0.1) is here labeled as v5.6.0.2
+## I am also providing a binary release for windows computers.
+### Steve Zabarnick N9SZ
+<img width="1195" height="703" alt="image" src="https://github.com/user-attachments/assets/4be576b9-9f5f-4864-b4fc-c70e7648a65c" />
