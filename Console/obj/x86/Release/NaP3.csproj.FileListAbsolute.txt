@@ -1,0 +1,58 @@
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.csproj.AssemblyReference.cache
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.csproj.ResolveComReference.cache
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\bin\x86\Release\NaP3.exe.config
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\bin\x86\Release\NaP3.exe
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\bin\x86\Release\ADODB.dll
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.AboutForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.HostSetup.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.ButtonSetup.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.ClusterForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.CWEdit.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.InputBox.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.FCDppForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.ColorButton.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.Console.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.EQForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.FilterForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.K3Form.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.MacroEdit.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.MacroForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.Progress.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.Properties.Resources.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.Setup.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.Splash.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.WaveControl.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.WisdomWait.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.csproj.GenerateResource.cache
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.csproj.CoreCompileInputs.cache
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.csproj.Up2Date
+C:\Users\zabar\Desktop\NaP3_development\NaP3 v.5.6.0.1 source\Console\obj\x86\Release\NaP3.exe
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\bin\x86\Release\NaP3.exe.config
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\bin\x86\Release\NaP3.exe
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\bin\x86\Release\ADODB.dll
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.csproj.AssemblyReference.cache
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.csproj.ResolveComReference.cache
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.AboutForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.HostSetup.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.ButtonSetup.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.ClusterForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.CWEdit.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.InputBox.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.FCDppForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.ColorButton.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.Console.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.EQForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.FilterForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.K3Form.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.MacroEdit.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.MacroForm.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.Progress.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.Properties.Resources.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.Setup.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.Splash.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.WaveControl.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.WisdomWait.resources
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.csproj.GenerateResource.cache
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.csproj.CoreCompileInputs.cache
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.csproj.Up2Date
+C:\Users\zabar\Desktop\NaP3_development\NaP3_source_mod\Console\obj\x86\Release\NaP3.exe

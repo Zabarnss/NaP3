@@ -1,0 +1,71 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(1154,5): warning MSB4211: The property "GetTargetPathDependsOn" is being set to a value for the first time, but it was already consumed at "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets (2274,5)".
+  fftw-wisdom.c
+  aset.c
+  bench-cost-postprocess.c
+  bench-exit.c
+  can-do.c
+  caset.c
+  dotens2.c
+  info.c
+  main.c
+  mflops.c
+  mp.c
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(63,8): warning C4244: '=': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(271,19): warning C4244: 'function': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(358,39): warning C4244: 'function': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(359,46): warning C4244: 'function': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(368,39): warning C4244: 'function': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(369,47): warning C4244: 'function': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(409,16): warning C4244: 'function': conversion from 'int' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(409,19): warning C4244: 'function': conversion from 'int' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(410,16): warning C4244: 'function': conversion from 'int' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(410,19): warning C4244: 'function': conversion from 'int' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(502,19): warning C4244: 'function': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\mp.c(617,15): warning C4244: 'function': conversion from 'int' to 'bench_real', possible loss of data
+  my-getopt.c
+  ovtpvt.c
+  pow2.c
+  problem.c
+  report.c
+  speed.c
+  tensor.c
+  timer.c
+  util.c
+  Generating Code...
+  Compiling...
+  verify-dft.c
+  verify-lib.c
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-lib.c(82,17): warning C4244: '=': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-lib.c(83,17): warning C4244: '=': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-lib.c(208,35): warning C4244: '=': conversion from 'trigreal' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-lib.c(209,35): warning C4244: '=': conversion from 'trigreal' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-lib.c(295,26): warning C4244: 'initializing': conversion from 'double' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-lib.c(311,16): warning C4244: 'initializing': conversion from 'double' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-lib.c(336,18): warning C4244: '=': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-lib.c(337,24): warning C4244: '=': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-lib.c(338,17): warning C4244: '=': conversion from 'double' to 'bench_real', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-lib.c(339,23): warning C4244: '=': conversion from 'double' to 'bench_real', possible loss of data
+  verify-r2r.c
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-r2r.c(182,11): warning C4244: '=': conversion from 'double' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-r2r.c(327,33): warning C4244: '=': conversion from 'trigreal' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-r2r.c(415,17): warning C4244: 'function': conversion from 'trigreal' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-r2r.c(443,12): warning C4244: '=': conversion from 'double' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-r2r.c(444,11): warning C4244: '=': conversion from 'double' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-r2r.c(481,23): warning C4244: '=': conversion from 'double' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2\verify-r2r.c(653,25): warning C4244: 'function': conversion from 'double' to 'R', possible loss of data
+  verify-rdft2.c
+  verify.c
+  zero.c
+  bench.c
+  fftw-bench.c
+  aligned-main.c
+  allocate.c
+  after-ccopy-from.c
+  after-ccopy-to.c
+  after-hccopy-from.c
+  after-hccopy-to.c
+  after-rcopy-from.c
+  after-rcopy-to.c
+  Generating Code...
+  LINK : /LTCG specified but no code generation required; remove /LTCG from the link command line to improve linker performance
+  fftw_wisdom_build.vcxproj -> C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\fftw_wisdom_build\Release\fftw_wisdom.exe

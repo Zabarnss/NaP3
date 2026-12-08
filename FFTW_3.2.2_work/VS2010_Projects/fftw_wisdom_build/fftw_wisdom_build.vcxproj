@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{a7ee86dc-a7fa-4fa8-bc2e-d71759e655e7}</ProjectGuid>
+    <RootNamespace>fftwwisdombuild</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <TargetName>fftw_wisdom</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions);BENCHFFT_SINGLE;
+HAVE_CONFIG_H
+;_CRT_SECURE_NO_WARNINGS</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\fftw_wisdom
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\tests
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\api
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\kernel
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\dft
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\dft\simd
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\dft\scalar
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\rdft
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\rdft\simd
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\rdft\scalar
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\reodft
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\simd</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions);BENCHFFT_SINGLE;HAVE_CONFIG_H;_CRT_SECURE_NO_WARNINGS;FFTW_DLL</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\fftw_wisdom;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\libbench2;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\tests;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\api;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\kernel;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\dft;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\dft\simd;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\dft\scalar;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\rdft;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\rdft\simd;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\rdft\scalar;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\reodft;C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\Source\fftw-3.2.2\simd;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\fftw-3.2.2-libs\Release</AdditionalLibraryDirectories>
+      <AdditionalDependencies>$(CoreLibraryDependencies);%(AdditionalDependencies);libfftw3f-3.lib</AdditionalDependencies>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\fftw_wisdom\fftw-wisdom.c" />
+    <ClCompile Include="..\libbench2\aset.c" />
+    <ClCompile Include="..\libbench2\bench-cost-postprocess.c" />
+    <ClCompile Include="..\libbench2\bench-exit.c" />
+    <ClCompile Include="..\libbench2\can-do.c" />
+    <ClCompile Include="..\libbench2\caset.c" />
+    <ClCompile Include="..\libbench2\dotens2.c" />
+    <ClCompile Include="..\libbench2\info.c" />
+    <ClCompile Include="..\libbench2\main.c" />
+    <ClCompile Include="..\libbench2\mflops.c" />
+    <ClCompile Include="..\libbench2\mp.c" />
+    <ClCompile Include="..\libbench2\my-getopt.c" />
+    <ClCompile Include="..\libbench2\ovtpvt.c" />
+    <ClCompile Include="..\libbench2\pow2.c" />
+    <ClCompile Include="..\libbench2\problem.c" />
+    <ClCompile Include="..\libbench2\report.c" />
+    <ClCompile Include="..\libbench2\speed.c" />
+    <ClCompile Include="..\libbench2\tensor.c" />
+    <ClCompile Include="..\libbench2\timer.c" />
+    <ClCompile Include="..\libbench2\util.c" />
+    <ClCompile Include="..\libbench2\verify-dft.c" />
+    <ClCompile Include="..\libbench2\verify-lib.c" />
+    <ClCompile Include="..\libbench2\verify-r2r.c" />
+    <ClCompile Include="..\libbench2\verify-rdft2.c" />
+    <ClCompile Include="..\libbench2\verify.c" />
+    <ClCompile Include="..\libbench2\zero.c" />
+    <ClCompile Include="..\tests\bench.c" />
+    <ClCompile Include="..\tests\fftw-bench.c" />
+    <ClCompile Include="..\libbench2\aligned-main.c" />
+    <ClCompile Include="..\libbench2\allocate.c" />
+    <ClCompile Include="..\libbench2\after-ccopy-from.c" />
+    <ClCompile Include="..\libbench2\after-ccopy-to.c" />
+    <ClCompile Include="..\libbench2\after-hccopy-from.c" />
+    <ClCompile Include="..\libbench2\after-hccopy-to.c" />
+    <ClCompile Include="..\libbench2\after-rcopy-from.c" />
+    <ClCompile Include="..\libbench2\after-rcopy-to.c" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

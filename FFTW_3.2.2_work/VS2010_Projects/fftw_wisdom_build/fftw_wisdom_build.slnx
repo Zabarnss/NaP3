@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Win32" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="fftw_wisdom_build.vcxproj" Id="a7ee86dc-a7fa-4fa8-bc2e-d71759e655e7" />
+</Solution>

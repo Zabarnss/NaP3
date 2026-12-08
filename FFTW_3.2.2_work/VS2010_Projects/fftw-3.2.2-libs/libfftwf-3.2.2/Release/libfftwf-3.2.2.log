@@ -1,0 +1,759 @@
+﻿  apiplan.c
+  configure.c
+  execute-dft-c2r.c
+  execute-dft-r2c.c
+  execute-dft.c
+  execute-r2r.c
+  execute-split-dft-c2r.c
+  execute-split-dft-r2c.c
+  execute-split-dft.c
+  execute.c
+  export-wisdom-to-file.c
+  export-wisdom-to-string.c
+  export-wisdom.c
+  f77api.c
+  flops.c
+  forget-wisdom.c
+  import-system-wisdom.c
+  import-wisdom-from-file.c
+  import-wisdom-from-string.c
+  import-wisdom.c
+  Compiling...
+  malloc.c
+  map-r2r-kind.c
+  mapflags.c
+  mkprinter-file.c
+  mktensor-iodims.c
+  mktensor-iodims64.c
+  mktensor-rowmajor.c
+  plan-dft-1d.c
+  plan-dft-2d.c
+  plan-dft-3d.c
+  plan-dft-c2r-1d.c
+  plan-dft-c2r-2d.c
+  plan-dft-c2r-3d.c
+  plan-dft-c2r.c
+  plan-dft-r2c-1d.c
+  plan-dft-r2c-2d.c
+  plan-dft-r2c-3d.c
+  plan-dft-r2c.c
+  plan-dft.c
+  plan-guru-dft-c2r.c
+  Compiling...
+  plan-guru-dft-r2c.c
+  plan-guru-dft.c
+  plan-guru-r2r.c
+  plan-guru-split-dft-c2r.c
+  plan-guru-split-dft-r2c.c
+  plan-guru-split-dft.c
+  plan-guru64-dft-c2r.c
+  plan-guru64-dft-r2c.c
+  plan-guru64-dft.c
+  plan-guru64-r2r.c
+  plan-guru64-split-dft-c2r.c
+  plan-guru64-split-dft-r2c.c
+  plan-guru64-split-dft.c
+  plan-many-dft-c2r.c
+  plan-many-dft-r2c.c
+  plan-many-dft.c
+  plan-many-r2r.c
+  plan-r2r-1d.c
+  plan-r2r-2d.c
+  plan-r2r-3d.c
+  Compiling...
+  plan-r2r.c
+  print-plan.c
+  rdft2-pad.c
+  the-planner.c
+  version.c
+  bluestein.c
+  buffered.c
+  conf.c
+  ct.c
+  dftw-direct.c
+  dftw-directsq.c
+  dftw-generic.c
+  dftw-genericbuf.c
+  direct.c
+  generic.c
+  indirect-transpose.c
+  indirect.c
+  kdft-dif.c
+  kdft-difsq.c
+  kdft-dit.c
+  kdft.c
+  nop.c
+  plan.c
+  problem.c
+  rader.c
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\dft\rader.c(64,22): warning C4244: '=': conversion from 'trigreal' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\dft\rader.c(65,35): warning C4244: '=': conversion from 'trigreal' to 'R', possible loss of data
+  Compiling...
+  rank-geq2.c
+  solve.c
+  vrank-geq1.c
+  zero.c
+  codlist.c
+  n1_10.c
+  n1_11.c
+  n1_12.c
+  n1_13.c
+  n1_14.c
+  n1_15.c
+  n1_16.c
+  n1_2.c
+  n1_20.c
+  n1_25.c
+  n1_3.c
+  n1_32.c
+  n1_4.c
+  n1_5.c
+  n1_6.c
+  n1_64.c
+  n1_7.c
+  n1_8.c
+  n1_9.c
+  Compiling...
+  q1_2.c
+  q1_3.c
+  q1_4.c
+  q1_5.c
+  q1_6.c
+  q1_8.c
+  t1_10.c
+  t1_12.c
+  t1_15.c
+  t1_16.c
+  t1_2.c
+  t1_20.c
+  t1_25.c
+  t1_3.c
+  t1_32.c
+  t1_4.c
+  t1_5.c
+  t1_6.c
+  t1_64.c
+  t1_7.c
+  Compiling...
+  t1_8.c
+  t1_9.c
+  t2_10.c
+  t2_16.c
+  t2_20.c
+  t2_25.c
+  t2_32.c
+  t2_4.c
+  t2_5.c
+  t2_64.c
+  t2_8.c
+  n.c
+  t.c
+  codlist.c
+  n1bv_10.c
+  n1bv_11.c
+  n1bv_12.c
+  n1bv_128.c
+  n1bv_13.c
+  n1bv_14.c
+  n1bv_15.c
+  n1bv_16.c
+  n1bv_2.c
+  n1bv_20.c
+  n1bv_25.c
+  n1bv_3.c
+  n1bv_32.c
+  n1bv_4.c
+  n1bv_5.c
+  n1bv_6.c
+  n1bv_64.c
+  n1bv_7.c
+  n1bv_8.c
+  Compiling...
+  n1bv_9.c
+  n1fv_10.c
+  n1fv_11.c
+  n1fv_12.c
+  n1fv_128.c
+  n1fv_13.c
+  n1fv_14.c
+  n1fv_15.c
+  n1fv_16.c
+  n1fv_2.c
+  n1fv_20.c
+  n1fv_25.c
+  n1fv_3.c
+  n1fv_32.c
+  n1fv_4.c
+  n1fv_5.c
+  n1fv_6.c
+  n1fv_64.c
+  n1fv_7.c
+  n1fv_8.c
+  Compiling...
+  n1fv_9.c
+  n2bv_10.c
+  n2bv_12.c
+  n2bv_14.c
+  n2bv_16.c
+  n2bv_2.c
+  n2bv_20.c
+  n2bv_32.c
+  n2bv_4.c
+  n2bv_6.c
+  n2bv_64.c
+  n2bv_8.c
+  n2fv_10.c
+  n2fv_12.c
+  n2fv_14.c
+  n2fv_16.c
+  n2fv_2.c
+  n2fv_20.c
+  n2fv_32.c
+  n2fv_4.c
+  Compiling...
+  n2fv_6.c
+  n2fv_64.c
+  n2fv_8.c
+  n2sv_16.c
+  n2sv_32.c
+  n2sv_4.c
+  n2sv_64.c
+  n2sv_8.c
+  q1bv_2.c
+  q1bv_4.c
+  q1bv_5.c
+  q1bv_8.c
+  q1fv_2.c
+  q1fv_4.c
+  q1fv_5.c
+  q1fv_8.c
+  t1buv_10.c
+  t1buv_2.c
+  t1buv_3.c
+  t1buv_4.c
+  Compiling...
+  t1buv_5.c
+  t1buv_6.c
+  t1buv_7.c
+  t1buv_8.c
+  t1buv_9.c
+  t1bv_10.c
+  t1bv_12.c
+  t1bv_15.c
+  t1bv_16.c
+  t1bv_2.c
+  t1bv_20.c
+  t1bv_25.c
+  t1bv_3.c
+  t1bv_32.c
+  t1bv_4.c
+  t1bv_5.c
+  t1bv_6.c
+  t1bv_64.c
+  t1bv_7.c
+  t1bv_8.c
+  Compiling...
+  t1bv_9.c
+  t1fuv_10.c
+  t1fuv_2.c
+  t1fuv_3.c
+  t1fuv_4.c
+  t1fuv_5.c
+  t1fuv_6.c
+  t1fuv_7.c
+  t1fuv_8.c
+  t1fuv_9.c
+  t1fv_10.c
+  t1fv_12.c
+  t1fv_15.c
+  t1fv_16.c
+  t1fv_2.c
+  t1fv_20.c
+  t1fv_25.c
+  t1fv_3.c
+  t1fv_32.c
+  t1fv_4.c
+  Compiling...
+  t1fv_5.c
+  t1fv_6.c
+  t1fv_64.c
+  t1fv_7.c
+  t1fv_8.c
+  t1fv_9.c
+  t1sv_16.c
+  t1sv_2.c
+  t1sv_32.c
+  t1sv_4.c
+  t1sv_8.c
+  t2bv_10.c
+  t2bv_16.c
+  t2bv_2.c
+  t2bv_20.c
+  t2bv_25.c
+  t2bv_32.c
+  t2bv_4.c
+  t2bv_5.c
+  t2bv_64.c
+  Compiling...
+  t2bv_8.c
+  t2fv_10.c
+  t2fv_16.c
+  t2fv_2.c
+  t2fv_20.c
+  t2fv_25.c
+  t2fv_32.c
+  t2fv_4.c
+  t2fv_5.c
+  t2fv_64.c
+  t2fv_8.c
+  t2sv_16.c
+  t2sv_32.c
+  t2sv_4.c
+  t2sv_8.c
+  t3bv_10.c
+  t3bv_16.c
+  t3bv_20.c
+  t3bv_25.c
+  t3bv_32.c
+  Compiling...
+  t3bv_4.c
+  t3bv_5.c
+  t3bv_8.c
+  t3fv_10.c
+  t3fv_16.c
+  t3fv_20.c
+  t3fv_25.c
+  t3fv_32.c
+  t3fv_4.c
+  t3fv_5.c
+  t3fv_8.c
+  n1b.c
+  n1f.c
+  n2b.c
+  n2f.c
+  n2s.c
+  q1b.c
+  q1f.c
+  t.c
+  ts.c
+  align.c
+  alloc.c
+  assert.c
+  awake.c
+  buffered.c
+  cpy1d.c
+  cpy2d-pair.c
+  cpy2d.c
+  ct.c
+  debug.c
+  extract-reim.c
+  hash.c
+  iabs.c
+  kalloc.c
+  md5-1.c
+  md5.c
+  minmax.c
+  ops.c
+  pickdim.c
+  plan.c
+  Compiling...
+  planner.c
+  primes.c
+  print.c
+  problem.c
+  rader.c
+  scan.c
+  solver.c
+  solvtab.c
+  stride.c
+  tensor.c
+  tensor1.c
+  tensor2.c
+  tensor3.c
+  tensor4.c
+  tensor5.c
+  tensor7.c
+  tensor8.c
+  tensor9.c
+  tile2d.c
+  timer.c
+  Compiling...
+  transpose.c
+  trig.c
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\kernel\trig.c(119,21): warning C4244: '=': conversion from 'trigreal' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\kernel\trig.c(120,21): warning C4244: '=': conversion from 'trigreal' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\kernel\trig.c(159,25): warning C4244: '=': conversion from 'trigreal' to 'R', possible loss of data
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\kernel\trig.c(160,25): warning C4244: '=': conversion from 'trigreal' to 'R', possible loss of data
+  twiddle.c
+  buffered.c
+  buffered2.c
+  conf.c
+  ct-hc2c-direct.c
+  ct-hc2c.c
+  dft-r2hc.c
+  dht-r2hc.c
+  dht-rader.c
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\rdft\dht-rader.c(177,29): warning C4244: '=': conversion from 'trigreal' to 'R', possible loss of data
+  direct-r2c.c
+  direct-r2r.c
+  direct2.c
+  generic.c
+  hc2hc-direct.c
+  hc2hc-generic.c
+  hc2hc.c
+  indirect.c
+  khc2c.c
+  khc2hc.c
+  kr2c.c
+  kr2r.c
+  Compiling...
+  nop.c
+  nop2.c
+  plan.c
+  plan2.c
+  problem.c
+  problem2.c
+  rank-geq2-rdft2.c
+  rank-geq2.c
+  rank0-rdft2.c
+  rank0.c
+  rdft-dht.c
+  rdft2-inplace-strides.c
+  rdft2-rdft.c
+  rdft2-strides.c
+  rdft2-tensor-max-index.c
+  solve.c
+  solve2.c
+  vrank-geq1-rdft2.c
+  vrank-geq1.c
+  vrank3-transpose.c
+  hc2c.c
+  hfb.c
+  r2c.c
+  r2r.c
+  codlist.c
+  hb2_16.c
+  hb2_20.c
+  hb2_25.c
+  hb2_32.c
+  hb2_4.c
+  hb2_5.c
+  hb2_8.c
+  hb_10.c
+  hb_12.c
+  hb_15.c
+  hb_16.c
+  hb_2.c
+  hb_20.c
+  hb_25.c
+  hb_3.c
+  hb_32.c
+  hb_4.c
+  hb_5.c
+  hb_6.c
+  Compiling...
+  hb_64.c
+  hb_7.c
+  hb_8.c
+  hb_9.c
+  hc2cb2_16.c
+  hc2cb2_20.c
+  hc2cb2_32.c
+  hc2cb2_4.c
+  hc2cb2_8.c
+  hc2cbdft2_16.c
+  hc2cbdft2_20.c
+  hc2cbdft2_32.c
+  hc2cbdft2_4.c
+  hc2cbdft2_8.c
+  hc2cbdft_10.c
+  hc2cbdft_12.c
+  hc2cbdft_16.c
+  hc2cbdft_2.c
+  hc2cbdft_20.c
+  hc2cbdft_32.c
+  Compiling...
+  hc2cbdft_4.c
+  hc2cbdft_6.c
+  hc2cbdft_8.c
+  hc2cb_10.c
+  hc2cb_12.c
+  hc2cb_16.c
+  hc2cb_2.c
+  hc2cb_20.c
+  hc2cb_32.c
+  hc2cb_4.c
+  hc2cb_6.c
+  hc2cb_8.c
+  r2cbIII_10.c
+  r2cbIII_12.c
+  r2cbIII_15.c
+  r2cbIII_16.c
+  r2cbIII_2.c
+  r2cbIII_20.c
+  r2cbIII_25.c
+  r2cbIII_3.c
+  Compiling...
+  r2cbIII_32.c
+  r2cbIII_4.c
+  r2cbIII_5.c
+  r2cbIII_6.c
+  r2cbIII_64.c
+  r2cbIII_7.c
+  r2cbIII_8.c
+  r2cbIII_9.c
+  r2cb_10.c
+  r2cb_11.c
+  r2cb_12.c
+  r2cb_128.c
+  r2cb_13.c
+  r2cb_14.c
+  r2cb_15.c
+  r2cb_16.c
+  r2cb_2.c
+  r2cb_20.c
+  r2cb_25.c
+  r2cb_3.c
+  Compiling...
+  r2cb_32.c
+  r2cb_4.c
+  r2cb_5.c
+  r2cb_6.c
+  r2cb_64.c
+  r2cb_7.c
+  r2cb_8.c
+  r2cb_9.c
+  codlist.c
+  hc2cf2_16.c
+  hc2cf2_20.c
+  hc2cf2_32.c
+  hc2cf2_4.c
+  hc2cf2_8.c
+  hc2cfdft2_16.c
+  hc2cfdft2_20.c
+  hc2cfdft2_32.c
+  hc2cfdft2_4.c
+  hc2cfdft2_8.c
+  hc2cfdft_10.c
+  hc2cfdft_12.c
+  hc2cfdft_16.c
+  hc2cfdft_2.c
+  hc2cfdft_20.c
+  hc2cfdft_32.c
+  hc2cfdft_4.c
+  hc2cfdft_6.c
+  hc2cfdft_8.c
+  Compiling...
+  hc2cf_10.c
+  hc2cf_12.c
+  hc2cf_16.c
+  hc2cf_2.c
+  hc2cf_20.c
+  hc2cf_32.c
+  hc2cf_4.c
+  hc2cf_6.c
+  hc2cf_8.c
+  hf2_16.c
+  hf2_20.c
+  hf2_25.c
+  hf2_32.c
+  hf2_4.c
+  hf2_5.c
+  hf2_8.c
+  hf_10.c
+  hf_12.c
+  hf_15.c
+  hf_16.c
+  Compiling...
+  hf_2.c
+  hf_20.c
+  hf_25.c
+  hf_3.c
+  hf_32.c
+  hf_4.c
+  hf_5.c
+  hf_6.c
+  hf_64.c
+  hf_7.c
+  hf_8.c
+  hf_9.c
+  r2cfII_10.c
+  r2cfII_12.c
+  r2cfII_15.c
+  r2cfII_16.c
+  r2cfII_2.c
+  r2cfII_20.c
+  r2cfII_25.c
+  r2cfII_3.c
+  Compiling...
+  r2cfII_32.c
+  r2cfII_4.c
+  r2cfII_5.c
+  r2cfII_6.c
+  r2cfII_64.c
+  r2cfII_7.c
+  r2cfII_8.c
+  r2cfII_9.c
+  r2cf_10.c
+  r2cf_11.c
+  r2cf_12.c
+  r2cf_128.c
+  r2cf_13.c
+  r2cf_14.c
+  r2cf_15.c
+  r2cf_16.c
+  r2cf_2.c
+  r2cf_20.c
+  r2cf_25.c
+  r2cf_3.c
+  Compiling...
+  r2cf_32.c
+  r2cf_4.c
+  r2cf_5.c
+  r2cf_6.c
+  r2cf_64.c
+  r2cf_7.c
+  r2cf_8.c
+  r2cf_9.c
+  codlist.c
+  e01_8.c
+  e10_8.c
+  codlist.c
+  hc2cbdftv_10.c
+  hc2cbdftv_12.c
+  hc2cbdftv_16.c
+  hc2cbdftv_2.c
+  hc2cbdftv_20.c
+  hc2cbdftv_32.c
+  hc2cbdftv_4.c
+  hc2cbdftv_6.c
+  hc2cbdftv_8.c
+  hc2cfdftv_10.c
+  hc2cfdftv_12.c
+  hc2cfdftv_16.c
+  hc2cfdftv_2.c
+  hc2cfdftv_20.c
+  hc2cfdftv_32.c
+  hc2cfdftv_4.c
+  hc2cfdftv_6.c
+  hc2cfdftv_8.c
+  hc2cbv.c
+  hc2cfv.c
+  conf.c
+  redft00e-r2hc-pad.c
+  redft00e-r2hc.c
+  reodft00e-splitradix.c
+  reodft010e-r2hc.c
+  reodft11e-r2hc-odd.c
+  reodft11e-r2hc.c
+  reodft11e-radix2.c
+  rodft00e-r2hc-pad.c
+  rodft00e-r2hc.c
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\reodft\rodft00e-r2hc.c(91,18): warning C4244: '=': conversion from 'double' to 'R', possible loss of data
+  altivec.c
+  mips_ps.c
+  sse.c
+  sse2.c
+  taint.c
+  sse.c
+  sse2.c
+  api.c
+  conf.c
+  ct.c
+  dft-vrank-geq1.c
+  f77api.c
+  hc2hc.c
+  openmp.c
+  rdft-vrank-geq1.c
+  threads.c
+  vrank-geq1-rdft2.c
+     Creating library C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\fftw-3.2.2-libs\Release\libfftw3f-3.lib and object C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\fftw-3.2.2-libs\Release\libfftw3f-3.exp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\simd\simd-sse.h(89): warning C4700: uninitialized local variable 'var' used
+  All 2861 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  libfftwf-3.2.2.vcxproj -> C:\Users\zabar\Desktop\NaP3_development\FFTW_3.2.2_work\VS2010_Projects\fftw-3.2.2-libs\Release\libfftw3f-3.dll
