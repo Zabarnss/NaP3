@@ -36,7 +36,7 @@ using System.Windows.Forms;
 
 
 namespace NaP3
-{		
+{ 		
 	class Display
 	{
 		#region Variable Declaration
@@ -72,17 +72,21 @@ namespace NaP3
 		private static int waterfall_counter;
 		
 		public static float[] rx1_average_buffer;					// Averaged display data buffer
-		public static float[] rx1_peak_buffer;						// Peak hold display data buffer
-
+		public static float[] rx1_peak_buffer;                      // Peak hold display data buffer
+                                                                    // Diagnostic rendering history
+        private static readonly object diagnosticHistoryLock = new object();
+        private static readonly string[] diagnosticHistory = new string[100];
+        private static int diagnosticHistoryIndex = 0;
+        private static int diagnosticHistoryCount = 0;
         private static int[] band_edge_list;                    // holds band edges
         public static List<Spot> display_spots;
 
         private System.Threading.Timer SequenceTimer;
         private System.DateTime SequenceStop;
+        
+        #endregion
 
-		#endregion
-
-		#region Properties
+        #region Properties
 
         private static FRSRegion current_region = FRSRegion.Region2; 
         public static FRSRegion CurrentRegion
@@ -960,11 +964,148 @@ namespace NaP3
             set { span_offset = value; }
         }
 
-		#endregion
+        #endregion
 
-		#region General Routines
+        #region General Routines
+    //    public static void RecordPanadapterState(
+    //        int width,
+    //        int height,
+    //        int low,
+    //        int high)
+    //    {
+    //        try
+    //        {
+    //            int currentDataLength =
+    //                current_display_data == null ? -1 : current_display_data.Length;
 
-		public static void Init()
+    //            int newDataLength =
+    //                new_display_data == null ? -1 : new_display_data.Length;
+
+    //            int pointsLength =
+    //                points == null ? -1 : points.Length;
+
+    //            string entry = String.Format(
+    //                "{0:yyyy-MM-dd HH:mm:ss.fff} | " +
+    //                "Thread={1} | W={2} | H={3} | " +
+    //                "Low={4} | High={5} | " +
+    //                "BUFFER_SIZE={6} | SampleRate={7} | " +
+    //                "DSPMode={8} | VFOA={9} | " +
+    //                "CurrentDataLength={10} | NewDataLength={11} | " +
+    //                "PointsLength={12} | PanFill={13}",
+    //                DateTime.Now,
+    //                System.Threading.Thread.CurrentThread.ManagedThreadId,
+    //                width,
+    //                height,
+    //                low,
+    //                high,
+    //                BUFFER_SIZE,
+    //                sample_rate,
+    //                rx1_dsp_mode,
+    //                vfoa_hz,
+    //                currentDataLength,
+    //                newDataLength,
+    //                pointsLength,
+    //                pan_fill);
+
+    //            lock (diagnosticHistoryLock)
+    //            {
+    //                diagnosticHistory[diagnosticHistoryIndex] = entry;
+
+    //                diagnosticHistoryIndex =
+    //                    (diagnosticHistoryIndex + 1) % diagnosticHistory.Length;
+
+    //                if (diagnosticHistoryCount < diagnosticHistory.Length)
+    //                    diagnosticHistoryCount++;
+    //            }
+    //        }
+    //        catch
+    //        {
+    //            // Diagnostic recording must never interfere with rendering.
+    //        }
+    //    }
+    //    private static void CheckPanadapterIndex(
+    //string arrayName,
+    //int index,
+    //int arrayLength,
+    //int width,
+    //int height,
+    //int low,
+    //int high,
+    //int startIndex,
+    //int numSamples)
+    //    {
+    //        if (index >= 0 && index < arrayLength)
+    //            return;
+
+    //        try
+    //        {
+    //            string message = String.Format(
+    //                "{0:yyyy-MM-dd HH:mm:ss.fff} INVALID ARRAY INDEX\r\n" +
+    //                "Array: {1}\r\n" +
+    //                "Requested index: {2}\r\n" +
+    //                "Array length: {3}\r\n" +
+    //                "W: {4}, H: {5}\r\n" +
+    //                "Low: {6}, High: {7}\r\n" +
+    //                "Start index: {8}, Num samples: {9}\r\n" +
+    //                "BUFFER_SIZE: {10}\r\n" +
+    //                "Thread ID: {11}\r\n\r\n",
+    //                DateTime.Now,
+    //                arrayName,
+    //                index,
+    //                arrayLength,
+    //                width,
+    //                height,
+    //                low,
+    //                high,
+    //                startIndex,
+    //                numSamples,
+    //                BUFFER_SIZE,
+    //                System.Threading.Thread.CurrentThread.ManagedThreadId);
+
+    //            string directory = System.IO.Path.Combine(
+    //                Environment.GetFolderPath(
+    //                    Environment.SpecialFolder.LocalApplicationData),
+    //                "NaP3");
+
+    //            System.IO.Directory.CreateDirectory(directory);
+
+    //            System.IO.File.AppendAllText(
+    //                System.IO.Path.Combine(
+    //                    directory,
+    //                    "NaP3_Panadapter_Diagnostic.log"),
+    //                message);
+    //        }
+    //        catch
+    //        {
+    //            // Never interfere with the original rendering operation.
+    //        }
+    //    }
+    //    public static string GetPanadapterHistory()
+    //    {
+    //        System.Text.StringBuilder result =
+    //            new System.Text.StringBuilder();
+
+    //        lock (diagnosticHistoryLock)
+    //        {
+    //            result.AppendLine("PANADAPTER RENDERING HISTORY");
+    //            result.AppendLine("Entries: " + diagnosticHistoryCount);
+
+    //            int start =
+    //                (diagnosticHistoryIndex - diagnosticHistoryCount +
+    //                 diagnosticHistory.Length) % diagnosticHistory.Length;
+
+    //            for (int i = 0; i < diagnosticHistoryCount; i++)
+    //            {
+    //                int index =
+    //                    (start + i) % diagnosticHistory.Length;
+
+    //                result.AppendLine(diagnosticHistory[index]);
+    //            }
+    //        }
+
+    //        return result.ToString();
+    //    }
+        public static void Init()
 		{
             histogram_data = new int[W];
 			histogram_history = new int[W];
@@ -1072,13 +1213,19 @@ namespace NaP3
 
         public static void SpanMove(long qsy)  // F5VNB this positions the display edges and passbands for different modes
         {
+
             // add a whole bunch of stuff to position
             // the mode passband when in fixed mode
-            if (qsy != 0 && qsy < console.SampleRate)
+            
+            // this is the red x fix line below
+            if (qsy != 0 && qsy > -console.SampleRate && qsy < console.SampleRate)
+            
+                // this is the original line that perputates the bug
+            //if (qsy != 0 && qsy < console.SampleRate)
             {
-                int span = rx_display_high - rx_display_low; // the span 'window' into the maximum span width
+                int span = rx_display_high - rx_display_low;
 
-                RXDisplayLow += (int)qsy;  // move the span window by the retune value
+                RXDisplayLow += (int)qsy;
                 RXDisplayHigh += (int)qsy;
 
                 if (Math.Abs(qsy) > span)
@@ -1087,6 +1234,7 @@ namespace NaP3
                     console.SampleRate = console.SampleRate;
                     return;
                 }
+
                 // find the span increment
                 if (rx_display_low <= -span)
                 {
@@ -1310,6 +1458,7 @@ namespace NaP3
                     }
                     break;
             }
+            //RecordPanadapterState(W, H, Low, High);
 
             if (average_on)
 				console.UpdateRX1DisplayAverage(rx1_average_buffer, current_display_data);
@@ -1341,21 +1490,46 @@ namespace NaP3
 
 				if (slope <= 1.0 || lindex == rindex) 
 				{
-// WA3OFF begin
-//						max =  current_display_data[lindex%4096]*((float)lindex-dval+1) + current_display_data[(lindex+1)%4096]*(dval-(float)lindex);
-                    max = current_display_data[lindex % BUFFER_SIZE] * ((float)lindex - dval + 1) + current_display_data[(lindex + 1) % BUFFER_SIZE] * (dval - (float)lindex);
-// WA3OFF end
+                    // WA3OFF begin
+                    //						max =  current_display_data[lindex%4096]*((float)lindex-dval+1) + current_display_data[(lindex+1)%4096]*(dval-(float)lindex);
+                    //CheckPanadapterIndex(
+                    //    "current_display_data[lindex]",
+                    //    lindex % BUFFER_SIZE,
+                    //    current_display_data.Length,
+                    //    W, H, Low, High,
+                    //    start_sample_index, num_samples);
+
+                    //CheckPanadapterIndex(
+                    //    "current_display_data[lindex + 1]",
+                    //    (lindex + 1) % BUFFER_SIZE,
+                    //    current_display_data.Length,
+                    //    W, H, Low, High,
+                    //    start_sample_index, num_samples);
+
+                    max = current_display_data[lindex % BUFFER_SIZE] *
+                          ((float)lindex - dval + 1) +
+                          current_display_data[(lindex + 1) % BUFFER_SIZE] *
+                          (dval - (float)lindex);
+
+                    // WA3OFF end
                 }
-				else 
-				{					
-					for(int j=lindex; j<rindex; j++)
-// WA3OFF begin
-//							if (current_display_data[j%4096] > max) max=current_display_data[j%4096];
-                        if (current_display_data[j % BUFFER_SIZE] > max) max = current_display_data[j % BUFFER_SIZE];
-// WA3OFF end
+                else
+                {
+                    for (int j = lindex; j < rindex; j++)
+                    {
+                        //CheckPanadapterIndex(
+                        //    "current_display_data[j]",
+                        //    j % BUFFER_SIZE,
+                        //    current_display_data.Length,
+                        //    W, H, Low, High,
+                        //    start_sample_index, num_samples);
+
+                       if (current_display_data[j % BUFFER_SIZE] > max)
+                            max = current_display_data[j % BUFFER_SIZE];
+                    }
                 }
 
-				max += rx1_display_cal_offset;
+                max += rx1_display_cal_offset;
 
 // WA3OFF begin
                 max += fft_size_cal_offset;
@@ -1367,7 +1541,14 @@ namespace NaP3
 					max_x = i;
 				}
 
-				points[i].X = i;
+                //CheckPanadapterIndex(
+                //    "points[i]",
+                //    i,
+                //    points == null ? -1 : points.Length,
+                //    W, H, Low, High,
+                //    start_sample_index, num_samples);
+
+                points[i].X = i;
 				points[i].Y = (int)(Math.Floor((spectrum_grid_max - max)*H/yRange));
 			} 
 			
@@ -1375,6 +1556,26 @@ namespace NaP3
 
             if (pan_fill)
             {
+                //CheckPanadapterIndex(
+                //    "points[W]",
+                //    W,
+                //    points == null ? -1 : points.Length,
+                //    W, H, Low, High,
+                //    start_sample_index, num_samples);
+
+                //CheckPanadapterIndex(
+                //    "points[W + 1]",
+                //    W + 1,
+                //    points == null ? -1 : points.Length,
+                //    W, H, Low, High,
+                //    start_sample_index, num_samples);
+
+                //CheckPanadapterIndex(
+                //    "points[W - 1]",
+                //    W - 1,
+                //    points == null ? -1 : points.Length,
+                //    W, H, Low, High,
+                //    start_sample_index, num_samples);
                 points[W].X = W; points[W].Y = H;
                 points[W + 1].X = 0; points[W + 1].Y = H;
 
@@ -1433,7 +1634,16 @@ namespace NaP3
 
                 int spot_x = (int)((float)(s.Freq * 1e6 - rf_freq - Low - rit) / (High - Low) * W);
                 if (spot_x < W && spot_x > 0)
+                {
+                    //CheckPanadapterIndex(
+                    //    "points[spot_x]",
+                    //    spot_x,
+                    //    points == null ? -1 : points.Length,
+                    //    W, H, Low, High,
+                    //    start_sample_index, num_samples);
+
                     spot_y = points[spot_x].Y;
+                }
 
                 if (spots_active)
                 {

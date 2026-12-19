@@ -239,8 +239,8 @@ namespace NaP3
 		private Thread multimeter_thread;					// updates the rx1/tx meter data
 		private Thread sql_update_thread;					// polls the RX signal strength
         private Thread wbir_thread;
-        
-		public Setup SetupForm;
+        //private bool diagnosticLogInitialized = false;
+        public Setup SetupForm;
 		public EQForm EQForm;
 		public FilterForm filterRX1Form;
         public AboutForm AboutForm; 
@@ -2635,7 +2635,9 @@ namespace NaP3
 					ProcessStartInfo psi = new ProcessStartInfo(Application.StartupPath + "\\fftw_wisdom.exe");
 					psi.WorkingDirectory = appDataPath;
 
-					Process p = Process.Start(psi);
+   
+
+                    Process p = Process.Start(psi);
 					p.WaitForExit();
                     if (p.HasExited)
                     {
@@ -7887,29 +7889,152 @@ namespace NaP3
 			return (y-16)*i*display_delay;
 		}
 
-		#endregion
+        #endregion
 
-		#region Paint Event Handlers
-		// ======================================================
-		// Paint Event Handlers
-		// ======================================================
+        #region Paint Event Handlers
+        // ======================================================
+        // Paint Event Handlers
+        // ======================================================
 
-		private void picDisplay_Paint(object sender, PaintEventArgs e)
-		{
-			switch(current_display_engine)
-			{
-				case DisplayEngine.GDI_PLUS:
-					Display.RenderGDIPlus(ref e);
-					break;
-				case DisplayEngine.DIRECT_X:
-					/*Thread t = new Thread(new ThreadStart(Display.RenderDirectX));
-						t.Name = "DirectX Background Update";
-						t.IsBackground = true;
-						t.Priority = ThreadPriority.Normal;
-						t.Start();*/
-					break;
-			}
-		}
+        private void picDisplay_Paint(object sender, PaintEventArgs e)
+        {
+            switch (current_display_engine)
+            {
+                case DisplayEngine.GDI_PLUS:
+                    Display.RenderGDIPlus(ref e);
+                    break;
+                case DisplayEngine.DIRECT_X:
+                    /*Thread t = new Thread(new ThreadStart(Display.RenderDirectX));
+                        t.Name = "DirectX Background Update";
+                        t.IsBackground = true;
+                        t.Priority = ThreadPriority.Normal;
+                        t.Start();*/
+                    break;
+            }
+        }
+        //private void picDisplay_Paint(object sender, PaintEventArgs e)
+        //{
+        //    string logDirectory = System.IO.Path.Combine(
+        //        Environment.GetFolderPath(
+        //            Environment.SpecialFolder.LocalApplicationData),
+        //        "NaP3");
+
+        //    string logPath = System.IO.Path.Combine(
+        //        logDirectory,
+        //        "NaP3_Panadapter_Diagnostic.log");
+
+        //    switch (current_display_engine)
+        //    {
+        //        case DisplayEngine.GDI_PLUS:
+        //            try
+        //            {
+        //                if (!diagnosticLogInitialized)
+        //                {
+        //                    System.IO.Directory.CreateDirectory(logDirectory);
+
+        //                    string startup =
+        //                        DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss.fff") +
+        //                        Environment.NewLine +
+        //                        "NaP3 diagnostic logging initialized." +
+        //                        Environment.NewLine +
+        //                        "Executable: " +
+        //                        System.Reflection.Assembly.GetExecutingAssembly().Location +
+        //                        Environment.NewLine +
+        //                        "----------------------------------------" +
+        //                        Environment.NewLine;
+
+        //                    System.IO.File.AppendAllText(logPath, startup);
+        //                    diagnosticLogInitialized = true;
+        //                }
+
+        //                Display.RenderGDIPlus(ref e);
+        //            }
+        //            catch (Exception ex)
+        //            {
+        //                try
+        //                {
+        //                    System.IO.Directory.CreateDirectory(logDirectory);
+
+        //                    System.Text.StringBuilder report =
+        //                        new System.Text.StringBuilder();
+
+        //                    report.AppendLine();
+        //                    report.AppendLine(
+        //                        DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss.fff"));
+        //                    report.AppendLine("PANADAPTER PAINT EXCEPTION");
+        //                    report.AppendLine(ex.ToString());
+        //                    report.AppendLine();
+        //                    report.AppendLine(Display.GetPanadapterHistory());
+
+        //                    report.AppendLine();
+        //                    report.AppendLine("APPLICATION STATE");
+        //                    report.AppendLine("Executable: " +
+        //                        System.Reflection.Assembly.GetExecutingAssembly().Location);
+        //                    report.AppendLine("Thread ID: " +
+        //                        System.Threading.Thread.CurrentThread.ManagedThreadId);
+        //                    report.AppendLine("Display engine: " + current_display_engine);
+        //                    report.AppendLine("Window state: " + this.WindowState);
+        //                    report.AppendLine("Window bounds: " + this.Bounds);
+        //                    report.AppendLine("Panadapter bounds: " + picDisplay.Bounds);
+
+        //                    report.AppendLine();
+        //                    report.AppendLine("DISPLAY DPI");
+
+        //                    try
+        //                    {
+        //                        using (System.Drawing.Graphics dpiGraphics =
+        //                            picDisplay.CreateGraphics())
+        //                        {
+        //                            report.AppendLine("DPI X: " + dpiGraphics.DpiX);
+        //                            report.AppendLine("DPI Y: " + dpiGraphics.DpiY);
+        //                        }
+        //                    }
+        //                    catch (Exception dpiEx)
+        //                    {
+        //                        report.AppendLine("DPI unavailable: " + dpiEx.Message);
+        //                    }
+
+        //                    report.AppendLine();
+        //                    report.AppendLine("MONITOR CONFIGURATION");
+
+        //                    System.Windows.Forms.Screen[] screens =
+        //                        System.Windows.Forms.Screen.AllScreens;
+
+        //                    report.AppendLine("Monitor count: " + screens.Length);
+
+        //                    foreach (System.Windows.Forms.Screen screen in screens)
+        //                    {
+        //                        report.AppendLine(
+        //                            "Device: " + screen.DeviceName +
+        //                            " | Primary: " + screen.Primary +
+        //                            " | Bounds: " + screen.Bounds +
+        //                            " | Working area: " + screen.WorkingArea);
+        //                    }
+
+        //                    report.AppendLine();
+        //                    report.AppendLine("----------------------------------------");
+
+        //                    System.IO.File.AppendAllText(
+        //                        logPath, report.ToString());
+        //                }
+        //                catch
+        //                {
+        //                    // Diagnostic logging must not hide the original exception.
+        //                }
+
+        //                throw;
+        //            }
+        //            break;
+
+        //        case DisplayEngine.DIRECT_X:
+        //            /*Thread t = new Thread(new ThreadStart(Display.RenderDirectX));
+        //                t.Name = "DirectX Background Update";
+        //                t.IsBackground = true;
+        //                t.Priority = ThreadPriority.Normal;
+        //                t.Start();*/
+        //            break;
+        //    }
+        //}
 
         private double avg_num = -130.0;
         private void picMultiMeterDigital_Paint(object sender, System.Windows.Forms.PaintEventArgs e)

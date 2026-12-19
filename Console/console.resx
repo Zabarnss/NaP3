@@ -164,7 +164,7 @@ Requires the display to be in AVG mode.</value>
     <value>btnZeroBeat</value>
   </data>
   <data name="&gt;&gt;btnZeroBeat.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;btnZeroBeat.Parent" xml:space="preserve">
     <value>panelSpan</value>
@@ -179,13 +179,13 @@ Requires the display to be in AVG mode.</value>
     <value>17, 39</value>
   </metadata>
   <data name="toolStripMenuItemShowTX.Size" type="System.Drawing.Size, System.Drawing">
-    <value>173, 22</value>
+    <value>172, 22</value>
   </data>
   <data name="toolStripMenuItemShowTX.Text" xml:space="preserve">
     <value>Show TX Passband</value>
   </data>
   <data name="contextMenuStripShowTX.Size" type="System.Drawing.Size, System.Drawing">
-    <value>174, 26</value>
+    <value>173, 26</value>
   </data>
   <data name="&gt;&gt;contextMenuStripShowTX.Name" xml:space="preserve">
     <value>contextMenuStripShowTX</value>
@@ -228,7 +228,7 @@ Right click allows auto TX passband view to be turned off.</value>
     <value>chkVFOSplit</value>
   </data>
   <data name="&gt;&gt;chkVFOSplit.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkVFOSplit.Parent" xml:space="preserve">
     <value>panelSpan</value>
@@ -270,7 +270,7 @@ Right click allows auto TX passband view to be turned off.</value>
     <value>btnVFOSwap</value>
   </data>
   <data name="&gt;&gt;btnVFOSwap.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;btnVFOSwap.Parent" xml:space="preserve">
     <value>panelSpan</value>
@@ -312,7 +312,7 @@ Right click allows auto TX passband view to be turned off.</value>
     <value>btnVFOAtoB</value>
   </data>
   <data name="&gt;&gt;btnVFOAtoB.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;btnVFOAtoB.Parent" xml:space="preserve">
     <value>panelSpan</value>
@@ -357,7 +357,7 @@ Right click allows auto TX passband view to be turned off.</value>
     <value>chkEnableSubRX</value>
   </data>
   <data name="&gt;&gt;chkEnableSubRX.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkEnableSubRX.Parent" xml:space="preserve">
     <value>panelSpan</value>
@@ -391,7 +391,7 @@ Remembered per mode.</value>
     <value>ptbSpan</value>
   </data>
   <data name="&gt;&gt;ptbSpan.Type" xml:space="preserve">
-    <value>NaP3.PrettyTrackBar, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>NaP3.PrettyTrackBar, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;ptbSpan.Parent" xml:space="preserve">
     <value>panelSpan</value>
@@ -461,7 +461,7 @@ Hover + mousewheel changes spectrum/waterfall proportions.</value>
     <value>chkDisplayFixed</value>
   </data>
   <data name="&gt;&gt;chkDisplayFixed.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkDisplayFixed.Parent" xml:space="preserve">
     <value>panelSpan</value>
@@ -509,7 +509,7 @@ with Ctrl increases/reduces range.
     <value>chkDisplayPeak</value>
   </data>
   <data name="&gt;&gt;chkDisplayPeak.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkDisplayPeak.Parent" xml:space="preserve">
     <value>panelSpan</value>
@@ -542,7 +542,7 @@ with Ctrl increases/reduces range.
     <value>comboDisplayMode</value>
   </data>
   <data name="&gt;&gt;comboDisplayMode.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ComboBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ComboBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;comboDisplayMode.Parent" xml:space="preserve">
     <value>panelSpan</value>
@@ -590,7 +590,7 @@ with Ctrl increases/reduces range.
     <value>chkDisplayAVG</value>
   </data>
   <data name="&gt;&gt;chkDisplayAVG.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkDisplayAVG.Parent" xml:space="preserve">
     <value>panelSpan</value>
@@ -632,7 +632,7 @@ with Ctrl increases/reduces range.
     <value>btnDisplayPanCenter</value>
   </data>
   <data name="&gt;&gt;btnDisplayPanCenter.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;btnDisplayPanCenter.Parent" xml:space="preserve">
     <value>panelSpan</value>
@@ -711,7 +711,7 @@ Controls rig and sdr.</value>
     <value>radFilter1</value>
   </data>
   <data name="&gt;&gt;radFilter1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radFilter1.Parent" xml:space="preserve">
     <value>panelFilter</value>
@@ -757,7 +757,7 @@ Controls rig and sdr.</value>
     <value>radFilter2</value>
   </data>
   <data name="&gt;&gt;radFilter2.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radFilter2.Parent" xml:space="preserve">
     <value>panelFilter</value>
@@ -803,7 +803,7 @@ Controls rig and sdr.</value>
     <value>radFilter7</value>
   </data>
   <data name="&gt;&gt;radFilter7.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radFilter7.Parent" xml:space="preserve">
     <value>panelFilter</value>
@@ -849,7 +849,7 @@ Controls rig and sdr.</value>
     <value>radFilter3</value>
   </data>
   <data name="&gt;&gt;radFilter3.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radFilter3.Parent" xml:space="preserve">
     <value>panelFilter</value>
@@ -895,7 +895,7 @@ Controls rig and sdr.</value>
     <value>radFilter6</value>
   </data>
   <data name="&gt;&gt;radFilter6.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radFilter6.Parent" xml:space="preserve">
     <value>panelFilter</value>
@@ -941,7 +941,7 @@ Controls rig and sdr.</value>
     <value>radFilter4</value>
   </data>
   <data name="&gt;&gt;radFilter4.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radFilter4.Parent" xml:space="preserve">
     <value>panelFilter</value>
@@ -987,7 +987,7 @@ Controls rig and sdr.</value>
     <value>radFilter5</value>
   </data>
   <data name="&gt;&gt;radFilter5.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radFilter5.Parent" xml:space="preserve">
     <value>panelFilter</value>
@@ -1032,7 +1032,7 @@ Controls rig and sdr.</value>
     <value>radFilterVAR</value>
   </data>
   <data name="&gt;&gt;radFilterVAR.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radFilterVAR.Parent" xml:space="preserve">
     <value>panelFilter</value>
@@ -1078,7 +1078,7 @@ for both rig and SDR, pick K3 usb/lsb with right click.</value>
     <value>radModeK3AM</value>
   </data>
   <data name="&gt;&gt;radModeK3AM.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeK3AM.Parent" xml:space="preserve">
     <value>panelModeK3</value>
@@ -1123,7 +1123,7 @@ for both rig and SDR, pick K3 usb/lsb with right click.</value>
     <value>radModeK3SSB</value>
   </data>
   <data name="&gt;&gt;radModeK3SSB.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeK3SSB.Parent" xml:space="preserve">
     <value>panelModeK3</value>
@@ -1168,7 +1168,7 @@ for both rig and SDR, pick K3 usb/lsb with right click.</value>
     <value>radModeK3CW</value>
   </data>
   <data name="&gt;&gt;radModeK3CW.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeK3CW.Parent" xml:space="preserve">
     <value>panelModeK3</value>
@@ -1213,7 +1213,7 @@ for both rig and SDR, pick K3 usb/lsb with right click.</value>
     <value>radModeK3FM</value>
   </data>
   <data name="&gt;&gt;radModeK3FM.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeK3FM.Parent" xml:space="preserve">
     <value>panelModeK3</value>
@@ -1260,7 +1260,7 @@ change to Data Rev
     <value>radModeK3DATA</value>
   </data>
   <data name="&gt;&gt;radModeK3DATA.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeK3DATA.Parent" xml:space="preserve">
     <value>panelModeK3</value>
@@ -1338,7 +1338,7 @@ change to Data Rev
     <value>radBand6</value>
   </data>
   <data name="&gt;&gt;radBand6.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand6.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1384,7 +1384,7 @@ change to Data Rev
     <value>radBandGEN</value>
   </data>
   <data name="&gt;&gt;radBandGEN.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBandGEN.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1432,7 +1432,7 @@ change to Data Rev
     <value>radBand2</value>
   </data>
   <data name="&gt;&gt;radBand2.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand2.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1477,7 +1477,7 @@ change to Data Rev
     <value>radBand10</value>
   </data>
   <data name="&gt;&gt;radBand10.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand10.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1522,7 +1522,7 @@ change to Data Rev
     <value>radBand12</value>
   </data>
   <data name="&gt;&gt;radBand12.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand12.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1567,7 +1567,7 @@ change to Data Rev
     <value>radBand15</value>
   </data>
   <data name="&gt;&gt;radBand15.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand15.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1612,7 +1612,7 @@ change to Data Rev
     <value>radBand17</value>
   </data>
   <data name="&gt;&gt;radBand17.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand17.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1657,7 +1657,7 @@ change to Data Rev
     <value>radBand20</value>
   </data>
   <data name="&gt;&gt;radBand20.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand20.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1702,7 +1702,7 @@ change to Data Rev
     <value>radBand30</value>
   </data>
   <data name="&gt;&gt;radBand30.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand30.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1747,7 +1747,7 @@ change to Data Rev
     <value>radBand40</value>
   </data>
   <data name="&gt;&gt;radBand40.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand40.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1792,7 +1792,7 @@ change to Data Rev
     <value>radBand60</value>
   </data>
   <data name="&gt;&gt;radBand60.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand60.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1837,7 +1837,7 @@ change to Data Rev
     <value>radBand160</value>
   </data>
   <data name="&gt;&gt;radBand160.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand160.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1882,7 +1882,7 @@ change to Data Rev
     <value>radBand80</value>
   </data>
   <data name="&gt;&gt;radBand80.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radBand80.Parent" xml:space="preserve">
     <value>panelBandHF</value>
@@ -1957,7 +1957,7 @@ change to Data Rev
     <value>chkNR</value>
   </data>
   <data name="&gt;&gt;chkNR.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkNR.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -1984,7 +1984,7 @@ change to Data Rev
     <value>comboAGC</value>
   </data>
   <data name="&gt;&gt;comboAGC.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ComboBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ComboBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;comboAGC.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2020,7 +2020,7 @@ change to Data Rev
     <value>lblAGC</value>
   </data>
   <data name="&gt;&gt;lblAGC.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;lblAGC.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2065,7 +2065,7 @@ change to Data Rev
     <value>chkBIN</value>
   </data>
   <data name="&gt;&gt;chkBIN.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkBIN.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2110,7 +2110,7 @@ change to Data Rev
     <value>chkANF</value>
   </data>
   <data name="&gt;&gt;chkANF.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkANF.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2155,7 +2155,7 @@ change to Data Rev
     <value>chkDSPNB2</value>
   </data>
   <data name="&gt;&gt;chkDSPNB2.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkDSPNB2.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2206,7 +2206,7 @@ change to Data Rev
     <value>ptbSubRXGain</value>
   </data>
   <data name="&gt;&gt;ptbSubRXGain.Type" xml:space="preserve">
-    <value>NaP3.PrettyTrackBar, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>NaP3.PrettyTrackBar, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;ptbSubRXGain.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2269,7 +2269,7 @@ change to Data Rev
     <value>chkRXEQ</value>
   </data>
   <data name="&gt;&gt;chkRXEQ.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkRXEQ.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2314,7 +2314,7 @@ change to Data Rev
     <value>chkNB</value>
   </data>
   <data name="&gt;&gt;chkNB.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkNB.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2347,7 +2347,7 @@ change to Data Rev
     <value>ptbMainRXGain</value>
   </data>
   <data name="&gt;&gt;ptbMainRXGain.Type" xml:space="preserve">
-    <value>NaP3.PrettyTrackBar, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>NaP3.PrettyTrackBar, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;ptbMainRXGain.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2392,7 +2392,7 @@ change to Data Rev
     <value>chkMUT</value>
   </data>
   <data name="&gt;&gt;chkMUT.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkMUT.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2428,7 +2428,7 @@ change to Data Rev
     <value>ptbRF</value>
   </data>
   <data name="&gt;&gt;ptbRF.Type" xml:space="preserve">
-    <value>NaP3.PrettyTrackBar, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>NaP3.PrettyTrackBar, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;ptbRF.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2464,7 +2464,7 @@ change to Data Rev
     <value>lblRF</value>
   </data>
   <data name="&gt;&gt;lblRF.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;lblRF.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2509,7 +2509,7 @@ change to Data Rev
     <value>chkSquelch</value>
   </data>
   <data name="&gt;&gt;chkSquelch.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.CheckBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;chkSquelch.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2545,7 +2545,7 @@ change to Data Rev
     <value>ptbSquelch</value>
   </data>
   <data name="&gt;&gt;ptbSquelch.Type" xml:space="preserve">
-    <value>NaP3.PrettyTrackBar, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>NaP3.PrettyTrackBar, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;ptbSquelch.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -2572,7 +2572,7 @@ change to Data Rev
     <value>comboMeterDisplayMode</value>
   </data>
   <data name="&gt;&gt;comboMeterDisplayMode.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ComboBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ComboBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;comboMeterDisplayMode.Parent" xml:space="preserve">
     <value>grpMultimeter</value>
@@ -2617,7 +2617,7 @@ change to Data Rev
     <value>comboDSPFFTBufSize</value>
   </data>
   <data name="&gt;&gt;comboDSPFFTBufSize.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ComboBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ComboBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;comboDSPFFTBufSize.Parent" xml:space="preserve">
     <value>grpMultimeter</value>
@@ -2662,7 +2662,7 @@ change to Data Rev
     <value>radModeAM</value>
   </data>
   <data name="&gt;&gt;radModeAM.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeAM.Parent" xml:space="preserve">
     <value>panelMode</value>
@@ -2707,7 +2707,7 @@ change to Data Rev
     <value>radModeLSB</value>
   </data>
   <data name="&gt;&gt;radModeLSB.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeLSB.Parent" xml:space="preserve">
     <value>panelMode</value>
@@ -2752,7 +2752,7 @@ change to Data Rev
     <value>radModeSAM</value>
   </data>
   <data name="&gt;&gt;radModeSAM.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeSAM.Parent" xml:space="preserve">
     <value>panelMode</value>
@@ -2797,7 +2797,7 @@ change to Data Rev
     <value>radModeCWL</value>
   </data>
   <data name="&gt;&gt;radModeCWL.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeCWL.Parent" xml:space="preserve">
     <value>panelMode</value>
@@ -2842,7 +2842,7 @@ change to Data Rev
     <value>radModeUSB</value>
   </data>
   <data name="&gt;&gt;radModeUSB.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeUSB.Parent" xml:space="preserve">
     <value>panelMode</value>
@@ -2887,7 +2887,7 @@ change to Data Rev
     <value>radModeCWU</value>
   </data>
   <data name="&gt;&gt;radModeCWU.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeCWU.Parent" xml:space="preserve">
     <value>panelMode</value>
@@ -2932,7 +2932,7 @@ change to Data Rev
     <value>radModeFMN</value>
   </data>
   <data name="&gt;&gt;radModeFMN.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeFMN.Parent" xml:space="preserve">
     <value>panelMode</value>
@@ -2977,7 +2977,7 @@ change to Data Rev
     <value>radModeDIGU</value>
   </data>
   <data name="&gt;&gt;radModeDIGU.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeDIGU.Parent" xml:space="preserve">
     <value>panelMode</value>
@@ -3022,7 +3022,7 @@ change to Data Rev
     <value>radModeDIGL</value>
   </data>
   <data name="&gt;&gt;radModeDIGL.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeDIGL.Parent" xml:space="preserve">
     <value>panelMode</value>
@@ -3067,7 +3067,7 @@ change to Data Rev
     <value>radModeYAMFM</value>
   </data>
   <data name="&gt;&gt;radModeYAMFM.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeYAMFM.Parent" xml:space="preserve">
     <value>panelModeY</value>
@@ -3112,7 +3112,7 @@ change to Data Rev
     <value>radModeYUSB</value>
   </data>
   <data name="&gt;&gt;radModeYUSB.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeYUSB.Parent" xml:space="preserve">
     <value>panelModeY</value>
@@ -3157,7 +3157,7 @@ change to Data Rev
     <value>radModeYLSB</value>
   </data>
   <data name="&gt;&gt;radModeYLSB.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeYLSB.Parent" xml:space="preserve">
     <value>panelModeY</value>
@@ -3202,7 +3202,7 @@ change to Data Rev
     <value>radModeYCW</value>
   </data>
   <data name="&gt;&gt;radModeYCW.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeYCW.Parent" xml:space="preserve">
     <value>panelModeY</value>
@@ -3247,7 +3247,7 @@ change to Data Rev
     <value>radModePKT</value>
   </data>
   <data name="&gt;&gt;radModePKT.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModePKT.Parent" xml:space="preserve">
     <value>panelModeY</value>
@@ -3292,7 +3292,7 @@ change to Data Rev
     <value>radModeRTTY</value>
   </data>
   <data name="&gt;&gt;radModeRTTY.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeRTTY.Parent" xml:space="preserve">
     <value>panelModeY</value>
@@ -3319,7 +3319,7 @@ change to Data Rev
     <value>comboMeterRXMode</value>
   </data>
   <data name="&gt;&gt;comboMeterRXMode.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ComboBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ComboBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;comboMeterRXMode.Parent" xml:space="preserve">
     <value>grpMultimeter</value>
@@ -3358,7 +3358,7 @@ change to Data Rev
     <value>btnTuneStepChangeLarger</value>
   </data>
   <data name="&gt;&gt;btnTuneStepChangeLarger.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;btnTuneStepChangeLarger.Parent" xml:space="preserve">
     <value>grpMultimeter</value>
@@ -3397,7 +3397,7 @@ change to Data Rev
     <value>btnTuneStepChangeSmaller</value>
   </data>
   <data name="&gt;&gt;btnTuneStepChangeSmaller.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;btnTuneStepChangeSmaller.Parent" xml:space="preserve">
     <value>grpMultimeter</value>
@@ -3431,7 +3431,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtWheelTune</value>
   </data>
   <data name="&gt;&gt;txtWheelTune.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtWheelTune.Parent" xml:space="preserve">
     <value>grpMultimeter</value>
@@ -3476,7 +3476,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>radModeOLSB</value>
   </data>
   <data name="&gt;&gt;radModeOLSB.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeOLSB.Parent" xml:space="preserve">
     <value>panelModeOrion</value>
@@ -3521,7 +3521,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>radModeOUSB</value>
   </data>
   <data name="&gt;&gt;radModeOUSB.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeOUSB.Parent" xml:space="preserve">
     <value>panelModeOrion</value>
@@ -3566,7 +3566,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>radModeOFSK</value>
   </data>
   <data name="&gt;&gt;radModeOFSK.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeOFSK.Parent" xml:space="preserve">
     <value>panelModeOrion</value>
@@ -3701,19 +3701,19 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>Macros</value>
   </data>
   <data name="mnuHelpContents.Size" type="System.Drawing.Size, System.Drawing">
-    <value>152, 22</value>
+    <value>138, 22</value>
   </data>
   <data name="mnuHelpContents.Text" xml:space="preserve">
     <value>Contents F1</value>
   </data>
   <data name="mnuHelpIndex.Size" type="System.Drawing.Size, System.Drawing">
-    <value>152, 22</value>
+    <value>138, 22</value>
   </data>
   <data name="mnuHelpIndex.Text" xml:space="preserve">
     <value>Index</value>
   </data>
   <data name="mnuAbout.Size" type="System.Drawing.Size, System.Drawing">
-    <value>152, 22</value>
+    <value>138, 22</value>
   </data>
   <data name="mnuAbout.Text" xml:space="preserve">
     <value>About NaP3</value>
@@ -3746,7 +3746,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>$this</value>
   </data>
   <data name="&gt;&gt;menuStrip1.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>2</value>
   </data>
   <data name="panelSpan.AutoScrollMargin" type="System.Drawing.Size, System.Drawing">
     <value>0, 0</value>
@@ -3767,13 +3767,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>panelSpan</value>
   </data>
   <data name="&gt;&gt;panelSpan.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;panelSpan.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;panelSpan.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>0</value>
   </data>
   <data name="panelFilter.AutoScrollMargin" type="System.Drawing.Size, System.Drawing">
     <value>0, 0</value>
@@ -3797,13 +3797,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>panelFilter</value>
   </data>
   <data name="&gt;&gt;panelFilter.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;panelFilter.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;panelFilter.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>1</value>
   </data>
   <data name="panelModeK3.AutoScrollMargin" type="System.Drawing.Size, System.Drawing">
     <value>0, 0</value>
@@ -3827,13 +3827,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>panelModeK3</value>
   </data>
   <data name="&gt;&gt;panelModeK3.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;panelModeK3.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;panelModeK3.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>3</value>
   </data>
   <data name="txtRigAnsInjection.Location" type="System.Drawing.Point, System.Drawing">
     <value>20, 220</value>
@@ -3851,13 +3851,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtRigAnsInjection</value>
   </data>
   <data name="&gt;&gt;txtRigAnsInjection.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtRigAnsInjection.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;txtRigAnsInjection.ZOrder" xml:space="preserve">
-    <value>11</value>
+    <value>4</value>
   </data>
   <data name="panelBandHF.AutoScrollMargin" type="System.Drawing.Size, System.Drawing">
     <value>0, 0</value>
@@ -3881,13 +3881,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>panelBandHF</value>
   </data>
   <data name="&gt;&gt;panelBandHF.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;panelBandHF.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;panelBandHF.ZOrder" xml:space="preserve">
-    <value>12</value>
+    <value>5</value>
   </data>
   <data name="panelDisplay.AutoScrollMargin" type="System.Drawing.Size, System.Drawing">
     <value>0, 0</value>
@@ -14506,7 +14506,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtDisplayPeakOffset</value>
   </data>
   <data name="&gt;&gt;txtDisplayPeakOffset.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtDisplayPeakOffset.Parent" xml:space="preserve">
     <value>panelDisplay</value>
@@ -14533,7 +14533,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtDisplayCursorOffset</value>
   </data>
   <data name="&gt;&gt;txtDisplayCursorOffset.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtDisplayCursorOffset.Parent" xml:space="preserve">
     <value>panelDisplay</value>
@@ -14560,7 +14560,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtDisplayCursorPower</value>
   </data>
   <data name="&gt;&gt;txtDisplayCursorPower.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtDisplayCursorPower.Parent" xml:space="preserve">
     <value>panelDisplay</value>
@@ -14587,7 +14587,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtDisplayCursorFreq</value>
   </data>
   <data name="&gt;&gt;txtDisplayCursorFreq.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtDisplayCursorFreq.Parent" xml:space="preserve">
     <value>panelDisplay</value>
@@ -14614,7 +14614,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtDisplayPeakPower</value>
   </data>
   <data name="&gt;&gt;txtDisplayPeakPower.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtDisplayPeakPower.Parent" xml:space="preserve">
     <value>panelDisplay</value>
@@ -14641,7 +14641,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtDisplayPeakFreq</value>
   </data>
   <data name="&gt;&gt;txtDisplayPeakFreq.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtDisplayPeakFreq.Parent" xml:space="preserve">
     <value>panelDisplay</value>
@@ -14671,7 +14671,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>btnHidden</value>
   </data>
   <data name="&gt;&gt;btnHidden.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.ButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;btnHidden.Parent" xml:space="preserve">
     <value>panelDisplay</value>
@@ -14692,13 +14692,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>panelDisplay</value>
   </data>
   <data name="&gt;&gt;panelDisplay.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;panelDisplay.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;panelDisplay.ZOrder" xml:space="preserve">
-    <value>13</value>
+    <value>6</value>
   </data>
   <data name="panelSDR.AutoScrollMargin" type="System.Drawing.Size, System.Drawing">
     <value>0, 0</value>
@@ -14731,7 +14731,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>lblAFSub</value>
   </data>
   <data name="&gt;&gt;lblAFSub.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;lblAFSub.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -14764,7 +14764,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>lblAFMain</value>
   </data>
   <data name="&gt;&gt;lblAFMain.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;lblAFMain.Parent" xml:space="preserve">
     <value>panelSDR</value>
@@ -14809,13 +14809,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>panelSDR</value>
   </data>
   <data name="&gt;&gt;panelSDR.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;panelSDR.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;panelSDR.ZOrder" xml:space="preserve">
-    <value>14</value>
+    <value>7</value>
   </data>
   <data name="lblFilterLabel.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -14851,7 +14851,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>lblFilterLabel</value>
   </data>
   <data name="&gt;&gt;lblFilterLabel.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;lblFilterLabel.Parent" xml:space="preserve">
     <value>grpVFOA</value>
@@ -14893,7 +14893,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>lblModeLabel</value>
   </data>
   <data name="&gt;&gt;lblModeLabel.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;lblModeLabel.Parent" xml:space="preserve">
     <value>grpVFOA</value>
@@ -14944,7 +14944,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtVFOALSD</value>
   </data>
   <data name="&gt;&gt;txtVFOALSD.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtVFOALSD.Parent" xml:space="preserve">
     <value>grpVFOA</value>
@@ -14974,7 +14974,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtVFOAMSD</value>
   </data>
   <data name="&gt;&gt;txtVFOAMSD.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtVFOAMSD.Parent" xml:space="preserve">
     <value>grpVFOA</value>
@@ -15004,7 +15004,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtVFOAFreq</value>
   </data>
   <data name="&gt;&gt;txtVFOAFreq.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtVFOAFreq.Parent" xml:space="preserve">
     <value>grpVFOA</value>
@@ -15031,13 +15031,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>grpVFOA</value>
   </data>
   <data name="&gt;&gt;grpVFOA.Type" xml:space="preserve">
-    <value>System.Windows.Forms.GroupBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.GroupBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;grpVFOA.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;grpVFOA.ZOrder" xml:space="preserve">
-    <value>15</value>
+    <value>8</value>
   </data>
   <data name="picMultiMeterDigital.Enabled" type="System.Boolean, mscorlib">
     <value>False</value>
@@ -15088,7 +15088,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>lblMultiSMeter</value>
   </data>
   <data name="&gt;&gt;lblMultiSMeter.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;lblMultiSMeter.Parent" xml:space="preserve">
     <value>grpMultimeter</value>
@@ -15109,13 +15109,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>grpMultimeter</value>
   </data>
   <data name="&gt;&gt;grpMultimeter.Type" xml:space="preserve">
-    <value>System.Windows.Forms.GroupBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.GroupBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;grpMultimeter.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;grpMultimeter.ZOrder" xml:space="preserve">
-    <value>16</value>
+    <value>9</value>
   </data>
   <data name="panelMode.AutoScrollMargin" type="System.Drawing.Size, System.Drawing">
     <value>0, 0</value>
@@ -15139,13 +15139,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>panelMode</value>
   </data>
   <data name="&gt;&gt;panelMode.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;panelMode.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;panelMode.ZOrder" xml:space="preserve">
-    <value>19</value>
+    <value>12</value>
   </data>
   <data name="panelModeY.AutoScrollMargin" type="System.Drawing.Size, System.Drawing">
     <value>0, 0</value>
@@ -15169,13 +15169,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>panelModeY</value>
   </data>
   <data name="&gt;&gt;panelModeY.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;panelModeY.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;panelModeY.ZOrder" xml:space="preserve">
-    <value>18</value>
+    <value>11</value>
   </data>
   <data name="txtVFOBLSD.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 15.75pt</value>
@@ -15199,7 +15199,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtVFOBLSD</value>
   </data>
   <data name="&gt;&gt;txtVFOBLSD.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtVFOBLSD.Parent" xml:space="preserve">
     <value>grpVFOB</value>
@@ -15250,7 +15250,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtVFOBMSD</value>
   </data>
   <data name="&gt;&gt;txtVFOBMSD.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtVFOBMSD.Parent" xml:space="preserve">
     <value>grpVFOB</value>
@@ -15292,7 +15292,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>lblVFOBLSD</value>
   </data>
   <data name="&gt;&gt;lblVFOBLSD.Type" xml:space="preserve">
-    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.LabelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;lblVFOBLSD.Parent" xml:space="preserve">
     <value>grpVFOB</value>
@@ -15322,7 +15322,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>txtVFOBFreq</value>
   </data>
   <data name="&gt;&gt;txtVFOBFreq.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.TextBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;txtVFOBFreq.Parent" xml:space="preserve">
     <value>grpVFOB</value>
@@ -15346,13 +15346,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>grpVFOB</value>
   </data>
   <data name="&gt;&gt;grpVFOB.Type" xml:space="preserve">
-    <value>System.Windows.Forms.GroupBoxTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.GroupBoxTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;grpVFOB.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;grpVFOB.ZOrder" xml:space="preserve">
-    <value>17</value>
+    <value>10</value>
   </data>
   <data name="panelModeOrion.AutoScrollMargin" type="System.Drawing.Size, System.Drawing">
     <value>0, 0</value>
@@ -15394,7 +15394,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>radModeOAM</value>
   </data>
   <data name="&gt;&gt;radModeOAM.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeOAM.Parent" xml:space="preserve">
     <value>panelModeOrion</value>
@@ -15436,7 +15436,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>radModeOLCW</value>
   </data>
   <data name="&gt;&gt;radModeOLCW.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeOLCW.Parent" xml:space="preserve">
     <value>panelModeOrion</value>
@@ -15478,7 +15478,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>radModeOUCW</value>
   </data>
   <data name="&gt;&gt;radModeOUCW.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeOUCW.Parent" xml:space="preserve">
     <value>panelModeOrion</value>
@@ -15520,7 +15520,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>radModeOFM</value>
   </data>
   <data name="&gt;&gt;radModeOFM.Type" xml:space="preserve">
-    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.RadioButtonTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;radModeOFM.Parent" xml:space="preserve">
     <value>panelModeOrion</value>
@@ -15544,13 +15544,13 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>panelModeOrion</value>
   </data>
   <data name="&gt;&gt;panelModeOrion.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>System.Windows.Forms.PanelTS, NaP3, Version=5.6.0.3, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;panelModeOrion.Parent" xml:space="preserve">
     <value>$this</value>
   </data>
   <data name="&gt;&gt;panelModeOrion.ZOrder" xml:space="preserve">
-    <value>20</value>
+    <value>13</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
@@ -15653,7 +15653,7 @@ Wheel tuning auto-enabled while cursor is on display.</value>
     <value>Manual</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>NaP3 - v5.6.0</value>
+    <value>NaP3 - v5.6.0.3</value>
   </data>
   <data name="&gt;&gt;timer_peak_text.Name" xml:space="preserve">
     <value>timer_peak_text</value>
